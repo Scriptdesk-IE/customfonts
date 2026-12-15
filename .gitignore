@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+.DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Cloudflare (OpenNext and Wrangler)
+/.open-next
+/.wrangler
+.dev.vars
